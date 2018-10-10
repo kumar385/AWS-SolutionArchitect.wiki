@@ -26,6 +26,21 @@ CloudFront delivers your content through a worldwide network of edge locations, 
  1. Finecgraned controls for buckets/objects
  2. E.g. GetObect ACL
 * Logging/event notification
+
+## S3 Encryption
+### In - Transit:
+* SSL/TLS
+* Turned on for objects by default
+
+At-rest
+* Server-side encryption
+1. SSE-S3: S3 Managed Keys - check box implemented, object level keys, master rotation
+2. SSE-KMS: Use of AWS Key Management service - Use of envelope to retrieve private key, keys under customer control
+3. SSE-C: Customer-managed keys given to S3 to crypt/decrypt objects
+
+* Client-side encryption
+- Encryption/decryption handled at client end,S3 sees only encrypted objects
+
 # Object versioning
 # Object replication
 # Object lifecycle management
