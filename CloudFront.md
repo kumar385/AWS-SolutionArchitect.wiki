@@ -7,9 +7,9 @@ CloudFront delivers your content through a worldwide network of edge locations, 
 * Terminology: Origin , Distribution, Edge Locations
 * Content is strored at Edge Locations, which are different thant AWS Regions/Availability Zones
 * CloudFront Origins:
-** S3, EC2, Classic Load Balancer (ELB), Rout 53, and external servers
-** supports http/https and RTMP Distributions
-** Distribution is the CloudFront collection of edge locations
+***  S3, EC2, Classic Load Balancer (ELB), Rout 53, and external servers
+***  supports http/https and RTMP Distributions
+***  Distribution is the CloudFront collection of edge locations
 
 
 # Access controls and BUcket access policies
