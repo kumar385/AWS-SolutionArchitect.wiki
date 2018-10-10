@@ -54,3 +54,5 @@ S3 is object storage built to store and retrieve any amount of data from anywher
  
  ## S3 Transfer Acceleration:
  Enables fast,easy and secure transfer of files over long distance between your client and an S3 bucket, Transfer Acceleration takes advantage of Amazon Cloud Front's globally distributed edge locations. As the data arrives at an edge location, data is routed to Amazon S3 over an optimized network path.
+
+There is OneZone -IA a well - know about it
