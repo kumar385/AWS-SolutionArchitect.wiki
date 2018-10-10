@@ -73,3 +73,8 @@ AWS S3 encryption: you can use your own key if you use API.
 * Automates service offering transitions
 * Reduces cost of object storage
 * No charge for lifecycle Management
+
+## Lifecycle management aligns object use patterns to S3/GLacier service offerings
+* Supports versionaing - both current and previous object versions
+* S3 Standard -> S3 IA ->Glacier ->Expiration = none of the stages are mandatory
+
