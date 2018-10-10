@@ -18,6 +18,14 @@ CloudFront delivers your content through a worldwide network of edge locations, 
 
 # Access controls and BUcket access policies
 # Security and Encryption
+* Default: Buckets and objects are private, accessible only to account owner
+* Access COntrol Lists (ACL)
+ 1. Offer read/write control to owner, other accounts, public for bucket/object
+ 2. Coarse-grained
+* Bucket Poicies
+ 1. Finecgraned controls for buckets/objects
+ 2. E.g. GetObect ACL
+* Logging/event notification
 # Object versioning
 # Object replication
 # Object lifecycle management
