@@ -66,3 +66,10 @@ AWS S3 encryption: you can use your own key if you use API.
 * Region must be unique
 * New objects in replicated bucket are copied automatically
 * Existing objects in replicated bucket are not copied
+
+# S3 Lifecycle Management
+* Objects often have a predictable use pattern: heavy, infrequent,rarely,never
+*Lifecycle managment aligns use patterns to S3/Glacier service offerings
+* Automates service offering transitions
+* Reduces cost of object storage
+* No charge for lifecycle Management
