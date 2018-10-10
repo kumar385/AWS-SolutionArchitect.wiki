@@ -11,6 +11,10 @@ CloudFront delivers your content through a worldwide network of edge locations, 
 ***  supports http/https and RTMP Distributions
 ***  Distribution is the CloudFront collection of edge locations
 
+* Edge locations can serve content and receive content
+* Object caching time defined by TTL
+* Cached objects can be cleared, but incur a charge
+
 
 # Access controls and BUcket access policies
 # Security and Encryption
