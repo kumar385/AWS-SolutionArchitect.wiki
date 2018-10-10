@@ -39,10 +39,10 @@ At-rest
 3. SSE-C: Customer-managed keys given to S3 to crypt/decrypt objects
 
 * Client-side encryption
-- Encryption/decryption handled at client end,S3 sees only encrypted objects
+1. Encryption/decryption handled at client end,S3 sees only encrypted objects
+# S3 Transfer acceleration
+* offloads object transfer (in/out) from bucket region location to AWS edge location
+* Toggle on/off from Management Console (plus CLI and API)
+* Generates approx 2X charge over regular network costs
 
-# Object versioning
-# Object replication
-# Object lifecycle management
-# Object transfer acceleration
 # Exam tips
