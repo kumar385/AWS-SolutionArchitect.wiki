@@ -58,3 +58,5 @@ S3 is object storage built to store and retrieve any amount of data from anywher
 There is OneZone -IA a well - know about it
 
 AWS S3 encryption: you can use your own key if you use API.
+
+By default existing objects before replication enabled wont be copied
