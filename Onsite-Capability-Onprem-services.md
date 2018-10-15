@@ -4,6 +4,8 @@ This is not very important for exam, might be one question.
 Hybrid storage service that enables your on-premises applications to seamlessly use AWS cloud storage.
 you can use the service for backup and archiving, disaster recovery.
 
+Storage gateway integrates with GLacier and lifecycle Management
+
 ## Options:
 ### File Gateway
 * Flat files stored in S3
@@ -14,7 +16,16 @@ you can use the service for backup and archiving, disaster recovery.
 
 * Stored volumes: Volumes help on-prem and backed up to S3
 
+Stored volumes let you store your primary data locally, while asynchronously backing up that data to AWS. Stored volumes provide your on-premises applciations with low-latency access to their datasets, while providing durable, off-site backups. You can create storage volumes and mount them as iSCSI devices from your on-premises application servers. Data written to your stored volumes is stored on your on-premises storage hardware. This data is asynchronously backed up to Amazon S3 in the form of Amazon Elastic Block Store snapshots.
+
 ![](https://docs.aws.amazon.com/storagegateway/latest/userguide/images/aws-storage-gateway-stored-diagram.png)
+
+**key factors**
+- Volume storage
+- Primary storage local, attached to Storage Gateway
+- Backs volumes up to S3 via EBS snapshots
+- Volumes can be recovered and retrieved
+
 
 * Cached Volumes: Volumes held in S3 and frequently accessed volumes held on-prem
 
