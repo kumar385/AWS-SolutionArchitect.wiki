@@ -44,6 +44,20 @@ https://aws.amazon.com/ec2/instance-types/
 
 # Elastic Block Store (EBS)
 Provide persistent block storage volumes attached to EC2 instances. Each EBS is automatically replicated with in its availability zone to protect you from component failure and can be attached to same availability one that is running instance in same availability zone.
+## volume types:
+### General purpose SSD:
+- Balance price and performance.
+- typical applications and webservers
+- Performance based on volume size
+- 3 IOPS per volume GB t0 10k GPS
+- minimum 100 IOPS 
+- Can burst upto 3K IOPS
+### Provisioned IOPS SSD:
+- Provides consistent through put
+- Use cases: IO intensive workload eg: databases
+- Upto 20k IOPS
+- Maximum IOPS volume sie of 50:1
+
       
 
 # AWS Key management service
