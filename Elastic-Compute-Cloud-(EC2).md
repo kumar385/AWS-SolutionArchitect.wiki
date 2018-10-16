@@ -6,7 +6,7 @@ You can scale up and down with in minutes.
   * Compute optmized 
   * Storage optimized - high bandwidth to fast SSD.
  
-## Pricing
+## Pricing Model
   * Ondemand: paid for by the second with no commitment
     1. Stop and start as desired
     2. No Commitment
