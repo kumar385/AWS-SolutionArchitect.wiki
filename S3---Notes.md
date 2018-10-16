@@ -58,7 +58,7 @@ S3 is object storage built to store and retrieve any amount of data from anywher
 There is OneZone -IA a well - know about it
 
 AWS S3 encryption: you can use your own key if you use API.
-## S3 Replication
+## S3 Cross Region Replication
 *By default existing objects before replication enabled wont be copied
 * Deleting individual object version or delete markers are not replicated
 * Delete markers are replicated
@@ -66,6 +66,7 @@ AWS S3 encryption: you can use your own key if you use API.
 * Region must be unique
 * New objects in replicated bucket are copied automatically
 * Existing objects in replicated bucket are not copied
+* Delete of Delete markers and deleted version wont flow across replicated region
 
 # S3 Lifecycle Management
 * Objects often have a predictable use pattern: heavy, infrequent,rarely,never
