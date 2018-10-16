@@ -74,12 +74,4 @@ Provide persistent block storage volumes attached to EC2 instances. Each EBS is 
 - lowest magnetic storage that **can be used as boot volumen**
 - optimized for throughput rather than IOPS.
       
-
-# AWS Key management service
-# Cloud HSM
-# Config
-# Data Pipeline
-# OpsWOrks
-# Elastic Beanstalk
-# CloudFormation
-# Trusted Advisor
+# EC2 Instances
