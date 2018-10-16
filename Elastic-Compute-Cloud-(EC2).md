@@ -21,6 +21,10 @@ You can scale up and down with in minutes.
         
   * Spot - Per second,based on bid, pre emptible.
   * Reserved - provide guarenteed capacity,lower per-second pricing based on upfront time commitment or payment
+     1. Sold on one year or 3 year commitment
+     2. Use cases:
+       - Application with stable traffic pattern
+       - Application with stable base traffic with occasional spikes
   * Dedicated hosts - Physical server dedicated to your use.Allows you to use software licenses that do not support running in virtualized environment. 
 
 # AWS Key management service
