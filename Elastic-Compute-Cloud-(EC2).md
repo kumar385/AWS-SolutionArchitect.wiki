@@ -81,4 +81,6 @@ Provide persistent block storage volumes attached to EC2 instances. Each EBS is 
 - Default:
   1. All inbound traffic blocked until port open insecurity group
   2. Outbound all ports are open.
+  3. Security group can allow traffic, cannot block any ip
+  
 
