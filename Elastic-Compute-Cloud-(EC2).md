@@ -58,6 +58,21 @@ Provide persistent block storage volumes attached to EC2 instances. Each EBS is 
 - Upto 20k IOPS
 - Maximum IOPS volume sie of 50:1
 
+### Throughput optimized HDD
+- Low cost magnetic storage
+- optimized through put instead of IOPS
+- Good for sequential read workloads
+- Cannot be boot volume
+
+### Cold HDD (SC1)
+- Lowest cost magnetic storage
+- Optimized for through put rather than IOPS
+- Cannot be boot volume
+- Designed for infrequent access data. eg: archival storage
+### Magnetic standard
+- infrequent access data.
+- lowest magnetic storage that **can be used as boot volumen**
+- optimized for throughput rather than IOPS.
       
 
 # AWS Key management service
