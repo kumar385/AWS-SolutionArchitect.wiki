@@ -75,3 +75,10 @@ Provide persistent block storage volumes attached to EC2 instances. Each EBS is 
 - optimized for throughput rather than IOPS.
       
 # EC2 Instances
+# EC2 Security groups 
+- like software firewall resident on instance
+- Rules control network traffic access
+- Default:
+  1. All inbound traffic blocked until port open insecurity group
+  2. Outbound all ports are open.
+
