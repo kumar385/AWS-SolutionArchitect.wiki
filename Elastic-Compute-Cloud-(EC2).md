@@ -16,16 +16,30 @@ You can scale up and down with in minutes.
        - Transient Execution
           1. Dev test
           2. Short term websites - marketing promotions or weekend or something like.
-    5. Very convinient
+    5. Very convenient
     6. Low cost and flexible
         
   * Spot - Per second,based on bid, pre emptible.
+     1. Spot price vary based on demand.
+     2. Instance launched when spot price drops lower the bid price and terminates when spot price goes beyond bid price.
+     3. Use cases:
+         - Flexible execution times
+         - Very cost sensitive applications.   
+
   * Reserved - provide guarenteed capacity,lower per-second pricing based on upfront time commitment or payment
      1. Sold on one year or 3 year commitment
      2. Use cases:
        - Application with stable traffic pattern
        - Application with stable base traffic with occasional spikes
+     3. Provides per second discount - upto 75%
+
   * Dedicated hosts - Physical server dedicated to your use.Allows you to use software licenses that do not support running in virtualized environment. 
+      1. No Other customer can run this.
+      2. Use Cases:
+         - Regulatory requirement do not allow multi tenant virtualization
+         - Software licenses that do not allow license migration
+         - Preference for not sharing server for performance 
+      
 
 # AWS Key management service
 # Cloud HSM
