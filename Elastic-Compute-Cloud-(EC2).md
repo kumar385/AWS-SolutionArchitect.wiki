@@ -45,6 +45,7 @@ https://aws.amazon.com/ec2/instance-types/
 # Elastic Block Store (EBS)
 Provide persistent block storage volumes attached to EC2 instances. Each EBS is automatically replicated with in its availability zone to protect you from component failure and can be attached to same availability one that is running instance in same availability zone.
 ## volume types:
+Volume is like disk drives. Root volume create at launch time.
 ### General purpose SSD:
 - Balance price and performance.
 - typical applications and webservers
